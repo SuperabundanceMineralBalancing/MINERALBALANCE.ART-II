@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Members Login – Superabundance</title>
+<link rel="icon" href="/members/logo-ring.webp">
+<link rel="stylesheet" href="/members/members.css">
+</head>
+<body data-page="login">
+<header class="top">
+  <a class="brand" href="/"><span>SUPERABUNDANCE</span></a>
+  <a class="back" href="/">← Back to website</a>
+</header>
+
+<main>
+  <div class="card">
+    <img class="logo" src="/members/logo-ring.webp" alt="Superabundance Mineral Balancing – Root Cause Protocol" width="200" height="200">
+    <div class="label">MEMBERS AREA</div>
+
+    <section id="v-login">
+      <form id="f-login">
+        <h1>Welcome back</h1>
+        <p class="sub">Log in to continue.</p>
+        <p id="m-login" class="msg" role="alert" hidden></p>
+        <label class="f">Email <input id="i-email" type="email" autocomplete="username" required placeholder="you@example.com"></label>
+        <label class="f">Password <input id="i-pw" type="password" autocomplete="current-password" required placeholder="Your password"></label>
+        <div class="row"><button type="button" class="linkbtn" id="go-forgot">Forgot password?</button></div>
+        <button class="btn" id="b-login" type="submit">Log in</button>
+      </form>
+    </section>
+
+    <section id="v-forgot" hidden>
+      <form id="f-forgot">
+        <h1>New password</h1>
+        <p class="sub">We'll email you a link to set a new password.</p>
+        <p id="m-forgot" class="msg" role="status" hidden></p>
+        <label class="f">Email <input id="i-femail" type="email" autocomplete="username" required placeholder="you@example.com"></label>
+        <button class="btn" id="b-forgot" type="submit">Send link</button>
+        <div class="row" style="justify-content:center"><button type="button" class="linkbtn" id="go-login">← Back to login</button></div>
+      </form>
+    </section>
+
+    <section id="v-newpw" hidden>
+      <form id="f-newpw">
+        <h1>Choose a password</h1>
+        <p class="sub">At least 10 characters.</p>
+        <p id="m-newpw" class="msg" role="alert" hidden></p>
+        <label class="f">New password <input id="i-new" type="password" autocomplete="new-password" required minlength="10"></label>
+        <button class="btn" id="b-newpw" type="submit">Save password</button>
+      </form>
+    </section>
+
+    <div class="diamond" aria-hidden="true">◆</div>
+  </div>
+</main>
+
+<footer class="foot">emanuel@superabundance.love</footer>
+<script src="/members/members.js"></script>
+</body>
+</html>
